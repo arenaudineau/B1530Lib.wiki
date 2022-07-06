@@ -1,5 +1,5 @@
 ## Installation verification
-By following the quick installation guide from README, you should be able to import the library wherever you want:
+By following the quick installation guide from [README](https://github.com/arenaudineau/B1530Lib/blob/main/README.md), you should be able to import the library wherever you want:
 ```python
 import B1530Lib
 ```
@@ -17,7 +17,7 @@ The library has not been correctly installed.
 ModuleNotFoundError: Failed to import B1530driver. Please make sure that the path to B1530driver files are set in PYTHONPATH'.
 ```
 
-The two licenced files `B1530driver.py` and `B1530ErrorModule.py` have not been found. Please refer to the README.
+The two licenced files `B1530driver.py` and `B1530ErrorModule.py` have not been found. Please refer to the [README](https://github.com/arenaudineau/B1530Lib/blob/main/README.md).
 
 #### Missing wgfmu DLL
 ```
