@@ -141,6 +141,12 @@ There are helper classes for the most common waveforms:
 ---
 All those subclasses have matching attributes to their parameters to get or set them.
 
+By default, unless explicitly requested using
+```python
+waveform.force_iv = True
+```
+The pulse is generated in `PG` mode (which is faster) and not in `FastIV`.
+
 #### Measurements
 Measurements to do are stored in each `WGFMU.meas`. They must be an instance of `B1530Lib.Measurement` which holds every required parameters in order to perform a measurement, and useful methods.
 Here is a summary of the parameters:
@@ -203,6 +209,8 @@ print(b.chan[1].meas) # pandas.DataFrame with columns 'timeV' and 'V'
 print(b.chan[2].meas) # pandas.DataFrame with columns 'timeI' and 'I'
 ```
 Times are in seconds, Voltages in volts and Currents in amperes.
+
+If waveforms are also generated on the same channel, it uses `FastIV` mode.
 
 #### Applying configuration
 After everything is set up, you have to call the method:
